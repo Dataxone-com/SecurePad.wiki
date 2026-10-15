@@ -28,3 +28,6 @@ Ships as a single standalone `SecurePad.exe` (no installer, no .NET runtime requ
 - Writes are atomic (temp file + rename) so a crash mid-save can never leave a half-written or partially plaintext file.
 - Plain text is never written to a `.spd` path; the app refuses rather than risk a confusing unencrypted file.
 - Nothing is ever sent over the network. There is no telemetry and no password recovery.
+
+**Feedback**
+Please feel free to share your feedback at tools@dataxone.com 
