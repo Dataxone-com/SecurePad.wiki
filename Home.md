@@ -136,6 +136,6 @@ Not at present. SecurePad is Windows only.
 
 ## Links
 
-- [Download the latest release](../../releases/latest)
+- [Download the latest release](https://github.com/Dataxone-com/SecurePad/releases)
 - [Product page](https://dataxone.com/password-protected-notepad-for-windows.html)
 - Published by [Dataxone Consulting](https://dataxone.com/)
